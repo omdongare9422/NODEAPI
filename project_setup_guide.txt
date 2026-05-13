@@ -1,0 +1,56 @@
+============================================================
+          PROJECT SETUP & RUNNING GUIDE
+============================================================
+
+PREREQUISITES
+------------------------------------------------------------
+1. Install MongoDB:
+   Download Link:
+   https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.3.2-signed.msi
+
+   Steps:
+   - Download the .msi installer from the link above.
+   - Run the installer and follow the on-screen instructions.
+   - Make sure MongoDB is running as a service or start it manually
+     before launching the project.
+
+
+RUNNING THE PROJECT
+------------------------------------------------------------
+
+TERMINAL 1 — Backend Setup
+------------------------------------------------------------
+1. Open a terminal inside the 'backend' folder.
+2. Run the following command to install dependencies:
+
+       npm install
+
+   (This will recreate the node_modules folder for the backend.)
+
+3. Start the backend server with:
+
+       npm run dev
+
+
+TERMINAL 2 — Frontend Setup
+------------------------------------------------------------
+1. Open a NEW terminal inside the 'frontend' folder.
+2. Run the following command to install dependencies:
+
+       npm install
+
+   (This will recreate the node_modules folder for the Angular app.)
+
+3. Start the frontend with either:
+
+       npm start
+   OR
+       ng serve
+
+
+------------------------------------------------------------
+NOTE:
+- Always start the Backend (Terminal 1) BEFORE the Frontend (Terminal 2).
+- Ensure MongoDB is running before starting the backend.
+- Both terminals must remain open while using the application.
+============================================================
